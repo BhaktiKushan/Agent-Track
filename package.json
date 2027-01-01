@@ -1,0 +1,21 @@
+{
+  "name": "agenttrack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AgentTrack - Agent Productivity & Performance Management System",
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,teal \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install --include=dev",
+    "build": "npm --prefix server install && npm --prefix client install --include=dev && npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test",
+    "seed": "npm --prefix server run seed",
+    "seed:demo": "npm --prefix server run seed:demo"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
