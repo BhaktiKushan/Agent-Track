@@ -2,7 +2,7 @@
 
 AgentTrack is a full-stack MERN **Agent Productivity & Performance Management System** built for Company ABC customer support. It replaces manual end-of-shift emails with structured reporting, live hour calculations, approval queues, make-up hour tracking, payroll calculation, and management analytics.
 
-- **Live URL:** _Add your Render URL here after deployment_
+- **Live URL:** https://agent-track-lx4r.onrender.com
 - **Repository:** https://github.com/BhaktiKushan/Agent-Track
 
 ## Screenshots
